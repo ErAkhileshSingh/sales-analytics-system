@@ -1,0 +1,43 @@
+INVALID RECORDS LOG
+==================================================
+
+TransactionID: T075
+  Reason: Quantity <= 0
+  Data: {'TransactionID': 'T075', 'Date': '2024-12-10', 'ProductID': 'P106', 'ProductName': 'Headphones', 'Quantity': '0', 'UnitPrice': '2826', 'CustomerID': 'C001', 'Region': 'South', 'error_reason': 'Quantity <= 0'}
+
+TransactionID: T072
+  Reason: Missing CustomerID
+  Data: {'TransactionID': 'T072', 'Date': '2024-12-26', 'ProductID': 'P103', 'ProductName': 'Keyboard', 'Quantity': '3', 'UnitPrice': '2488', 'CustomerID': '', 'Region': 'South', 'error_reason': 'Missing CustomerID'}
+
+TransactionID: T076
+  Reason: UnitPrice <= 0
+  Data: {'TransactionID': 'T076', 'Date': '2024-12-11', 'ProductID': 'P107', 'ProductName': 'USB Cable', 'Quantity': '5', 'UnitPrice': '-459', 'CustomerID': 'C025', 'Region': 'East', 'error_reason': 'UnitPrice <= 0'}
+
+TransactionID: T077
+  Reason: UnitPrice <= 0
+  Data: {'TransactionID': 'T077', 'Date': '2024-12-13', 'ProductID': 'P109', 'ProductName': 'Wireless Mouse', 'Quantity': '9', 'UnitPrice': '-998', 'CustomerID': 'C001', 'Region': 'North', 'error_reason': 'UnitPrice <= 0'}
+
+TransactionID: T073
+  Reason: Missing CustomerID
+  Data: {'TransactionID': 'T073', 'Date': '2024-12-26', 'ProductID': 'P107', 'ProductName': 'USB Cable', 'Quantity': '4', 'UnitPrice': '236', 'CustomerID': '', 'Region': 'North', 'error_reason': 'Missing CustomerID'}
+
+TransactionID: X2
+  Reason: TransactionID not starting with 'T'
+  Data: {'TransactionID': 'X2', 'Date': '2024-12-07', 'ProductID': 'P110', 'ProductName': 'Laptop Charger', 'Quantity': '5', 'UnitPrice': '1590', 'CustomerID': 'C023', 'Region': 'West', 'error_reason': "TransactionID not starting with 'T'"}
+
+TransactionID: T071
+  Reason: Missing Region
+  Data: {'TransactionID': 'T071', 'Date': '2024-12-29', 'ProductID': 'P109', 'ProductName': 'Wireless Mouse', 'Quantity': '7', 'UnitPrice': '1771', 'CustomerID': 'C024', 'Region': '', 'error_reason': 'Missing Region'}
+
+TransactionID: X611
+  Reason: TransactionID not starting with 'T'
+  Data: {'TransactionID': 'X611', 'Date': '2024-12-06', 'ProductID': 'P105', 'ProductName': 'Webcam', 'Quantity': '10', 'UnitPrice': '3087', 'CustomerID': 'C002', 'Region': 'North', 'error_reason': "TransactionID not starting with 'T'"}
+
+TransactionID: X395
+  Reason: TransactionID not starting with 'T'
+  Data: {'TransactionID': 'X395', 'Date': '2024-12-12', 'ProductID': 'P107', 'ProductName': 'USB Cable', 'Quantity': '6', 'UnitPrice': '323', 'CustomerID': 'C020', 'Region': 'North', 'error_reason': "TransactionID not starting with 'T'"}
+
+TransactionID: T074
+  Reason: Quantity <= 0
+  Data: {'TransactionID': 'T074', 'Date': '2024-12-28', 'ProductID': 'P101', 'ProductName': 'Laptop', 'Quantity': '0', 'UnitPrice': '59577', 'CustomerID': 'C007', 'Region': 'West', 'error_reason': 'Quantity <= 0'}
+
