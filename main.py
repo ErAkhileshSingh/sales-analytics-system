@@ -7,7 +7,6 @@ Analyzes sales records from text files, fetches product info from dummyjson.com,
 and generates a full report.
 
 Author: Akhilesh Singh
-Date: 2024-01-14
 """
 
 import os
