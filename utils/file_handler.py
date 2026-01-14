@@ -1,36 +1,16 @@
-"""
-File Handler Module
-Handles file reading operations with encoding support and error handling.
-
-Part 1: Data File Handler & Preprocessing
-"""
+# Handles reading parsing and cleaning the sales data files
+# Part 1 of the assignment
 
 import os
 from typing import List, Tuple, Dict, Any, Optional
 
 
-# ================================================================
-# Task 1.1: Read Sales Data with Encoding Handling
-# ================================================================
+# Read the sales data file securely
 
 def read_sales_data(filename: str) -> List[str]:
     """
-    Reads sales data from file handling encoding issues.
-    
-    Args:
-        filename: Path to the sales data file
-        
-    Returns: 
-        list of raw lines (strings), excluding header and empty lines
-        
-    Expected Output Format:
-        ['T001|2024-12-01|P101|Laptop|2|45000|C001|North', ...]
-        
-    Handles:
-        - Different encodings (utf-8, latin-1, cp1252)
-        - FileNotFoundError with appropriate error message
-        - Skips header row
-        - Removes empty lines
+    Reads the file and returns raw lines.
+    Handles different encodings (utf-8, latin-1, etc) just in case.
     """
     # Check if file exists
     if not os.path.exists(filename):

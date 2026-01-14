@@ -1,13 +1,13 @@
 """
-Sales Analytics System - Main Application
-==========================================
-Task 5.1: Main Script with Complete Execution Flow
+Sales Analytics System
+======================
+Module 3 Assignment - Python Programming
 
-A comprehensive Python system for processing, analyzing, and reporting 
-on sales transaction data.
+Analyzes sales records from text files, fetches product info from dummyjson.com,
+and generates a full report.
 
-Author: [Your Name]
-Assignment: Module 3 - Python Programming
+Author: Akhilesh Singh
+Date: 2024-01-14
 """
 
 import os

@@ -1,7 +1,4 @@
-"""
-API Handler Module
-Handles external API integration for fetching product information.
-"""
+# Handles API calls to dummyjson.com and report generation
 
 import requests
 from typing import Dict, Any, Optional, List
@@ -63,16 +60,7 @@ class APIHandler:
     
     def fetch_product_info(self, product_id: str) -> Optional[Dict[str, Any]]:
         """
-        Fetch product information from API.
-        
-        Note: Using JSONPlaceholder as a demo API.
-        In production, this would connect to actual product API.
-        
-        Args:
-            product_id: Product ID to fetch
-            
-        Returns:
-            Product information dict or None
+        Fetches product info from API (simulated or real).
         """
         # Using posts endpoint as demo (simulating product API)
         # Extract numeric part from product_id (e.g., "P101" -> 1)
@@ -180,9 +168,7 @@ def fetch_product_categories() -> Dict[str, str]:
     return categories
 
 
-# ================================================================
-# Part 3: DummyJSON API Integration Functions
-# ================================================================
+# Part 3: API stuff (DummyJSON)
 
 def fetch_all_products() -> List[Dict[str, Any]]:
     """
@@ -328,9 +314,7 @@ def save_enriched_data(enriched_transactions: List[Dict[str, Any]],
         return False
 
 
-# ================================================================
-# Part 4: Report Generation Function
-# ================================================================
+# Report generation logic
 
 def generate_sales_report(transactions: List[Dict[str, Any]], 
                           enriched_transactions: List[Dict[str, Any]] = None,

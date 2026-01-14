@@ -95,30 +95,25 @@ python main.py
 
 ---
 
-## 📋 Module Descriptions
+## 📋 Project Modules
 
-### Part 1: File Handling (`utils/file_handler.py`)
+### File Handling (`utils/file_handler.py`)
+Responsible for reading the raw pipe-delimited text files.
+- `read_sales_data`: Loads the file, handling weird encodings.
+- `parse_transactions`: Cleans up the data (fixing commas in numbers, etc).
+- `validate_and_filter`: Checks for bad records (missing IDs, negative prices) so we only process good data.
 
-Handles all file reading, parsing, validation, and filtering.
-- **read_sales_data**: Robust file reading with encoding handling.
-- **parse_transactions**: Cleaning and parsing raw data into dictionaries.
-- **validate_and_filter**: Data validation rules and filtering logic.
+### Data Processing (`utils/data_processor.py`)
+The heavy lifting for analytics.
+- **Revenue**: Calculates total sales and averages.
+- **Regions**: Breakdows sales by North/South/East/West.
+- **Products**: Finds top sellers and low performers.
+- **Trends**: Analyzes daily sales to find peak days.
 
-### Part 2: Data Processing (`utils/data_processor.py`)
-
-Contains all analytical functions.
-- **calculate_total_revenue**: Overall sales calculation.
-- **region_wise_sales**: Geographic analysis.
-- **top_selling_products**: Product ranking.
-- **customer_analysis**: Customer spending insights.
-- **daily_sales_trend**: Time-series analysis.
-
-### Parts 3 & 4: API & Reports (`utils/api_handler.py`)
-
-Handles external integrations and report generation.
-- **APIHandler**: Class for managing DummyJSON API interactions.
-- **enrich_sales_data**: Integrating API data with local sales records.
-- **generate_sales_report**: Creating the final 8-section comprehensive report.
+### API & Reports (`utils/api_handler.py`)
+- **API**: Connects to the DummyJSON API to fetch extra product details (matching IDs like P101 -> 1).
+- **Enrichment**: Adds brand/category info to our sales data.
+- **Reporting**: Generates the final 8-section textual report.
 
 ---
 
@@ -133,11 +128,6 @@ Handles external integrations and report generation.
 
 ## 👨‍💻 Author
 
-**[Your Name]**  
+**Akhilesh Singh**  
 Module 3: Python Programming Assignment
 
----
-
-## 📝 License
-
-This project is created for educational purposes.

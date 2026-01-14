@@ -1,31 +1,15 @@
-"""
-Data Processor Module
-Handles data cleaning, validation, and analysis of sales records.
-
-Part 2: Data Processing (Lists, Dictionaries & Functions)
-"""
+# Data Processing Logic
+# Contains all the functions for analyzing sales data (revenue, regions, etc)
 
 from typing import List, Dict, Tuple, Any
 from collections import defaultdict
 
 
-# ================================================================
-# Task 2.1a: Calculate Total Revenue
-# ================================================================
+# Calculate Total Revenue
 
 def calculate_total_revenue(transactions: List[Dict]) -> float:
     """
-    Calculates total revenue from all transactions.
-    
-    Args:
-        transactions: list of transaction dictionaries
-        
-    Returns: 
-        float (total revenue)
-        
-    Expected Output: 
-        Single number representing sum of (Quantity * UnitPrice)
-        Example: 1545000.50
+    Sum up (Quantity * UnitPrice) for all transactions to get total revenue.
     """
     total = 0.0
     for trans in transactions:
@@ -35,9 +19,7 @@ def calculate_total_revenue(transactions: List[Dict]) -> float:
     return total
 
 
-# ================================================================
-# Task 2.1b: Region-wise Sales Analysis
-# ================================================================
+# Region Analysis
 
 def region_wise_sales(transactions: List[Dict]) -> Dict[str, Dict[str, Any]]:
     """
