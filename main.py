@@ -23,15 +23,15 @@ if sys.platform == 'win32':
 # Add project root to path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-# Import from Q1: File Handler
-from Q1_File_Handler.file_handler import (
+# Import from utils/file_handler.py (Part 1: File Handling)
+from utils.file_handler import (
     read_sales_data,
     parse_transactions,
     validate_and_filter
 )
 
-# Import from Q2: Data Processing
-from Q2_Data_Processing.data_processor import (
+# Import from utils/data_processor.py (Part 2: Data Processing)
+from utils.data_processor import (
     calculate_total_revenue,
     region_wise_sales,
     top_selling_products,
@@ -41,16 +41,14 @@ from Q2_Data_Processing.data_processor import (
     low_performing_products
 )
 
-# Import from Q3: API Integration
-from Q3_API_Integration.api_handler import (
+# Import from utils/api_handler.py (Parts 3 & 4: API Integration + Report Generation)
+from utils.api_handler import (
     fetch_all_products,
     create_product_mapping,
     enrich_sales_data,
-    save_enriched_data
+    save_enriched_data,
+    generate_sales_report
 )
-
-# Import from Q4: Report Generation
-from Q4_Report_Generation.report_generator import generate_sales_report
 
 
 def format_currency(amount: float) -> str:

@@ -10,24 +10,13 @@ A comprehensive Python-based sales data analytics system that processes sales tr
 sales-analytics-system/
 │
 ├── 📄 README.md                    # Project documentation
-├── 📄 main.py                      # Main application entry point (Task 5.1)
+├── 📄 main.py                      # Main application entry point
 ├── 📄 requirements.txt             # Python dependencies
 │
-├── 📂 Q1_File_Handler/             # Part 1: File I/O & Preprocessing
-│   ├── __init__.py
-│   └── file_handler.py             # Task 1.1, 1.2, 1.3
-│
-├── 📂 Q2_Data_Processing/          # Part 2: Data Processing
-│   ├── __init__.py
-│   └── data_processor.py           # Task 2.1, 2.2, 2.3
-│
-├── 📂 Q3_API_Integration/          # Part 3: API Integration
-│   ├── __init__.py
-│   └── api_handler.py              # Task 3.1, 3.2
-│
-├── 📂 Q4_Report_Generation/        # Part 4: Report Generation
-│   ├── __init__.py
-│   └── report_generator.py         # Task 4.1
+├── 📂 utils/                       # Utility packages per functionality
+│   ├── file_handler.py             # Part 1: File I/O & Preprocessing
+│   ├── data_processor.py           # Part 2: Data Analysis
+│   └── api_handler.py              # Parts 3 & 4: API Integration + Reports
 │
 ├── 📂 data/
 │   ├── sales_data.txt              # Input sales data
@@ -106,68 +95,30 @@ python main.py
 
 ---
 
-## 📋 Assignment Tasks & Points
+## 📋 Module Descriptions
 
-### Part 1: File Handling & Preprocessing (30 points)
+### Part 1: File Handling (`utils/file_handler.py`)
 
-| Task | Function | Description |
-|------|----------|-------------|
-| 1.1 | `read_sales_data()` | Read file with encoding handling |
-| 1.2 | `parse_transactions()` | Parse and clean data, handle commas |
-| 1.3 | `validate_and_filter()` | Validate rules, display filter options |
+Handles all file reading, parsing, validation, and filtering.
+- **read_sales_data**: Robust file reading with encoding handling.
+- **parse_transactions**: Cleaning and parsing raw data into dictionaries.
+- **validate_and_filter**: Data validation rules and filtering logic.
 
-```bash
-python Q1_File_Handler/file_handler.py
-```
+### Part 2: Data Processing (`utils/data_processor.py`)
 
-### Part 2: Data Processing (25 points)
+Contains all analytical functions.
+- **calculate_total_revenue**: Overall sales calculation.
+- **region_wise_sales**: Geographic analysis.
+- **top_selling_products**: Product ranking.
+- **customer_analysis**: Customer spending insights.
+- **daily_sales_trend**: Time-series analysis.
 
-| Task | Function | Description |
-|------|----------|-------------|
-| 2.1a | `calculate_total_revenue()` | Sum of all sales |
-| 2.1b | `region_wise_sales()` | Sales analysis by region |
-| 2.1c | `top_selling_products()` | Top n products by quantity |
-| 2.1d | `customer_analysis()` | Customer purchase patterns |
-| 2.2a | `daily_sales_trend()` | Daily revenue and customer count |
-| 2.2b | `find_peak_sales_day()` | Highest revenue day |
-| 2.3a | `low_performing_products()` | Products below threshold |
+### Parts 3 & 4: API & Reports (`utils/api_handler.py`)
 
-```bash
-python Q2_Data_Processing/data_processor.py
-```
-
-### Part 3: API Integration (20 points)
-
-| Task | Function | Description |
-|------|----------|-------------|
-| 3.1a | `fetch_all_products()` | Fetch from DummyJSON API |
-| 3.1b | `create_product_mapping()` | Create ID → info mapping |
-| 3.2 | `enrich_sales_data()` | Enrich with API data |
-| - | `save_enriched_data()` | Save to pipe-delimited file |
-
-```bash
-python Q3_API_Integration/api_handler.py
-```
-
-### Part 4: Report Generation (15 points)
-
-| Task | Function | Description |
-|------|----------|-------------|
-| 4.1 | `generate_sales_report()` | 8-section comprehensive report |
-
-Report includes: Header, Overall Summary, Region-wise Performance, Top 5 Products, Top 5 Customers, Daily Sales Trend, Product Performance Analysis, API Enrichment Summary
-
-```bash
-python Q4_Report_Generation/report_generator.py
-```
-
-### Part 5: Main Application (10 points)
-
-| Feature | Description |
-|---------|-------------|
-| Complete Workflow | 10-step execution flow |
-| User Interaction | Filter options for region/amount |
-| Error Handling | Try-except blocks throughout |
+Handles external integrations and report generation.
+- **APIHandler**: Class for managing DummyJSON API interactions.
+- **enrich_sales_data**: Integrating API data with local sales records.
+- **generate_sales_report**: Creating the final 8-section comprehensive report.
 
 ---
 
