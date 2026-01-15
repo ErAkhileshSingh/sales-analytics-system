@@ -1,11 +1,10 @@
-# Handles reading parsing and cleaning the sales data files
-# Part 1 of the assignment
+
 
 import os
 from typing import List, Tuple, Dict, Any, Optional
 
 
-# Read the sales data file securely
+
 
 def read_sales_data(filename: str) -> List[str]:
     """
@@ -47,9 +46,9 @@ def read_sales_data(filename: str) -> List[str]:
     return raw_lines
 
 
-# ================================================================
+
 # Task 1.2: Parse and Clean Data
-# ================================================================
+
 
 def parse_transactions(raw_lines: List[str]) -> List[Dict[str, Any]]:
     """
@@ -136,9 +135,9 @@ def parse_transactions(raw_lines: List[str]) -> List[Dict[str, Any]]:
     return transactions
 
 
-# ================================================================
+
 # Task 1.3: Data Validation and Filtering
-# ================================================================
+
 
 def validate_and_filter(
     transactions: List[Dict[str, Any]], 
@@ -276,9 +275,9 @@ def validate_and_filter(
     return (valid_transactions, invalid_count, filter_summary)
 
 
-# ================================================================
+
 # Additional Helper Functions (for main.py compatibility)
-# ================================================================
+
 
 def read_sales_file(file_path: str) -> Tuple[List[str], List[str]]:
     """

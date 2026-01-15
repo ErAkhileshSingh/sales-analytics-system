@@ -1,4 +1,3 @@
-# Handles API calls to dummyjson.com and report generation
 
 import requests
 from typing import Dict, Any, Optional, List

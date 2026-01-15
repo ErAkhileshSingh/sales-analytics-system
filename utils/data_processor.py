@@ -1,5 +1,3 @@
-# Data Processing Logic
-# Contains all the functions for analyzing sales data (revenue, regions, etc)
 
 from typing import List, Dict, Tuple, Any
 from collections import defaultdict
@@ -76,9 +74,9 @@ def region_wise_sales(transactions: List[Dict]) -> Dict[str, Dict[str, Any]]:
     return sorted_regions
 
 
-# ================================================================
+
 # Task 2.1c: Top Selling Products
-# ================================================================
+
 
 def top_selling_products(transactions: List[Dict], n: int = 5) -> List[Tuple[str, int, float]]:
     """
@@ -128,9 +126,9 @@ def top_selling_products(transactions: List[Dict], n: int = 5) -> List[Tuple[str
     return products_list[:n]
 
 
-# ================================================================
+
 # Task 2.1d: Customer Purchase Analysis
-# ================================================================
+
 
 def customer_analysis(transactions: List[Dict]) -> Dict[str, Dict[str, Any]]:
     """
@@ -195,9 +193,9 @@ def customer_analysis(transactions: List[Dict]) -> Dict[str, Dict[str, Any]]:
     return sorted_result
 
 
-# ================================================================
+
 # Task 2.2a: Daily Sales Trend
-# ================================================================
+
 
 def daily_sales_trend(transactions: List[Dict]) -> Dict[str, Dict[str, Any]]:
     """
@@ -255,9 +253,9 @@ def daily_sales_trend(transactions: List[Dict]) -> Dict[str, Dict[str, Any]]:
     return result
 
 
-# ================================================================
+
 # Task 2.2b: Find Peak Sales Day
-# ================================================================
+
 
 def find_peak_sales_day(transactions: List[Dict]) -> Tuple[str, float, int]:
     """
@@ -284,9 +282,9 @@ def find_peak_sales_day(transactions: List[Dict]) -> Tuple[str, float, int]:
     return (peak_date, peak_stats['revenue'], peak_stats['transaction_count'])
 
 
-# ================================================================
+
 # Task 2.3a: Low Performing Products
-# ================================================================
+
 
 def low_performing_products(transactions: List[Dict], threshold: int = 10) -> List[Tuple[str, int, float]]:
     """
@@ -334,9 +332,9 @@ def low_performing_products(transactions: List[Dict], threshold: int = 10) -> Li
     return low_performers
 
 
-# ================================================================
+
 # Additional Analysis Functions (for main.py compatibility)
-# ================================================================
+
 
 def clean_product_name(name: str) -> str:
     """Remove commas from product names."""

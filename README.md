@@ -38,7 +38,7 @@ sales-analytics-system/
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/sales-analytics-system.git
+git clone https://github.com/ErAkhileshSingh/sales-analytics-system.git
 cd sales-analytics-system
 
 # Install dependencies

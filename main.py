@@ -1,14 +1,3 @@
-"""
-Sales Analytics System
-======================
-Module 3 Assignment - Python Programming
-
-Analyzes sales records from text files, fetches product info from dummyjson.com,
-and generates a full report.
-
-Author: Akhilesh Singh
-"""
-
 import os
 import sys
 import io
@@ -144,37 +133,21 @@ def apply_filters(transactions: list) -> list:
 
 
 def main():
-    """
-    Main execution function.
-    
-    Workflow:
-    1. Print welcome message
-    2. Read sales data file (handle encoding)
-    3. Parse and clean transactions
-    4. Display filter options and apply if requested
-    5. Validate transactions
-    6. Display validation summary
-    7. Perform all data analyses
-    8. Fetch products from API
-    9. Enrich sales data with API info
-    10. Save enriched data to file
-    11. Generate comprehensive report
-    12. Print success message with file locations
-    """
+
     
     try:
-        # ============================================================
+        
         # STEP 0: Welcome
-        # ============================================================
+        
         display_welcome()
         
         # Define paths
         script_dir = os.path.dirname(os.path.abspath(__file__))
         data_file = os.path.join(script_dir, "data", "sales_data.txt")
         
-        # ============================================================
+         
         # STEP 1: Read Sales Data
-        # ============================================================
+        
         print("[1/10] Reading sales data...")
         try:
             raw_lines = read_sales_data(data_file)
@@ -186,22 +159,22 @@ def main():
             print(f"    ✗ Error reading file: {e}")
             return
         
-        # ============================================================
+        
         # STEP 2: Parse and Clean Data
-        # ============================================================
+        
         print("\n[2/10] Parsing and cleaning data...")
         transactions = parse_transactions(raw_lines)
         print(f"    ✓ Parsed {len(transactions)} records")
         
-        # ============================================================
+        
         # STEP 3: Filter Options
-        # ============================================================
+       
         print("\n[3/10] Filter Options Available:")
         filtered_transactions = apply_filters(transactions)
         
-        # ============================================================
+        
         # STEP 4: Validate Transactions
-        # ============================================================
+        
         print("\n[4/10] Validating transactions...")
         valid_trans, invalid_count, error_log = validate_and_filter(filtered_transactions)
         print(f"    ✓ Valid: {len(valid_trans)} | Invalid: {invalid_count}")
@@ -210,9 +183,9 @@ def main():
             print("    ✗ No valid transactions to process!")
             return
         
-        # ============================================================
+        
         # STEP 5: Analyze Sales Data
-        # ============================================================
+        
         print("\n[5/10] Analyzing sales data...")
         
         # Run all analysis functions
@@ -229,9 +202,9 @@ def main():
         print(f"      - Regions Analyzed: {len(regions)}")
         print(f"      - Peak Day: {peak_day[0]} ({format_currency(peak_day[1])})")
         
-        # ============================================================
+        
         # STEP 6: Fetch Products from API
-        # ============================================================
+        
         print("\n[6/10] Fetching product data from API...")
         try:
             api_products = fetch_all_products()
@@ -244,9 +217,9 @@ def main():
             print(f"    ⚠ API error: {e}")
             api_products = []
         
-        # ============================================================
+        
         # STEP 7: Enrich Sales Data
-        # ============================================================
+        
         print("\n[7/10] Enriching sales data...")
         if api_products:
             product_mapping = create_product_mapping(api_products)
@@ -260,9 +233,9 @@ def main():
             enriched_trans = valid_trans
             print("    → Skipped (no API data available)")
         
-        # ============================================================
+        
         # STEP 8: Save Enriched Data
-        # ============================================================
+        
         print("\n[8/10] Saving enriched data...")
         enriched_file = os.path.join(script_dir, "data", "enriched_sales_data.txt")
         
@@ -274,9 +247,9 @@ def main():
         else:
             print("    → Skipped (no enriched data to save)")
         
-        # ============================================================
+        
         # STEP 9: Generate Report
-        # ============================================================
+        
         print("\n[9/10] Generating report...")
         
         # Use enriched transactions for report if available
@@ -287,9 +260,9 @@ def main():
         else:
             print("    ⚠ Could not generate report")
         
-        # ============================================================
+        
         # STEP 10: Complete
-        # ============================================================
+        
         print("\n[10/10] Process Complete!")
         print("=" * 50)
         
